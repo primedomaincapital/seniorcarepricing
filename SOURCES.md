@@ -26,3 +26,4 @@ Swapped under the portfolio-wide image audit. Every pick personally verified by 
 - images/hands.jpg — Pexels (ID in image-replace manifests)
 - images/hero.jpg — Pexels (ID in image-replace manifests)
 - images/home.jpg — Pexels (ID in image-replace manifests)
+- care.jpg — Pexels photo 36706841 (Pexels License), replaced Jan 1, 2027 quarterly photo audit.
